@@ -18,6 +18,6 @@ In linked Lists each node is composed of a data and a reference/link to the next
 * Can store items with different sizes: an array assumes every element to be exactly the same size.
 * It's easier for a linked list to grow organically. An array's size needs to be know ahead of the time, or re-created when it needs to grow. 
 ### Disadvantages of Linked List
-Waste memory because of the references.
-Nodes in a linked list must be read in order from the beginning as linked lists have sequential access (array items can be reached via indexes in O(1) time)
-Difficulties arise in linked lists when it comes to reverse traversing. **Singly linked** lists are extremely difficult to navigate backwards. **Solution: ** Use doublly linked lists because it is easier to read but down side of it is that a lot of memory is wasted in allocating space for back pointer. 
+* Waste memory because of the references.
+* Nodes in a linked list must be read in order from the beginning as linked lists have sequential access (array items can be reached via indexes in O(1) time)
+* Difficulties arise in linked lists when it comes to reverse traversing. **Singly linked** lists are extremely difficult to navigate backwards. **Solution: ** Use doublly linked lists because it is easier to read but down side of it is that a lot of memory is wasted in allocating space for back pointer. 
