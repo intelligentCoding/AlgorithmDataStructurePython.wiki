@@ -20,4 +20,4 @@ In linked Lists each node is composed of a data and a reference/link to the next
 ### Disadvantages of Linked List
 * Waste memory because of the references.
 * Nodes in a linked list must be read in order from the beginning as linked lists have sequential access (array items can be reached via indexes in O(1) time)
-* Difficulties arise in linked lists when it comes to reverse traversing. **Singly linked** lists are extremely difficult to navigate backwards. **Solution: ** Use doublly linked lists because it is easier to read but down side of it is that a lot of memory is wasted in allocating space for back pointer. 
+* Difficulties arise in linked lists when it comes to reverse traversing. ****Singly linked**** lists are extremely difficult to navigate backwards. **Solution: ** Use doublly linked lists because it is easier to read but down side of it is that a lot of memory is wasted in allocating space for back pointer. 
