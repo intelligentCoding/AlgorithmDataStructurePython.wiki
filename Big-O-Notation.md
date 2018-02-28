@@ -40,7 +40,13 @@ def func_lin(list1):
 func_lin(list1)
 ```
 In this function every single value of **list1 **will be printed. So the number of operations (print statment) depends on the value of **list1**. If **list1** has 100 values it will print 100 times, other means if the list has '**n**' value it will be printed for '**n**' times. that is why it is a ** O(n)** linear function. 
+> Let's assume that the addition of these numbers is the most expensive operation in this algorithm. It stands to reason that to add these two numbers together we have to add together 6 digits (and possibly carry a 7th). If we add two 100 digit numbers together we have to do 100 additions. If we add two 10,000 digit numbers we have to do 10,000 additions.
 
+> See the pattern? The complexity (being the number of operations) is directly proportional to the number of digits n in the larger number. We call this O(n) or linear complexity.
+
+> Subtraction is similar (except you may need to borrow instead of carry).
+
+[click here](https://stackoverflow.com/questions/487258/what-is-a-plain-english-explanation-of-big-o-notation/487278#487278)
 # O(n^2) Quadratic:
 ```python
 def func_quad(lst):
