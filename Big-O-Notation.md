@@ -57,3 +57,11 @@ list2 = [1,2,3]
 func_quad(list2)
 ```
 As we see in the function that a loop is called 2 times. For for each list item the loop is called twice. So this function will have n^2 times the operations, hence it is O(n^2) function. 
+
+> Multiplication is different. You line the numbers up, take the first digit in the bottom number and multiply it in turn against each digit in the top number and so on through each digit. So to multiply our two 6 digit numbers we must do 36 multiplications. We may need to do as many as 10 or 11 column adds to get the end result too.
+
+> If we have two 100-digit numbers we need to do 10,000 multiplications and 200 adds. For two one million digit numbers we need to do one trillion (1012) multiplications and two million adds.
+
+> As the algorithm scales with n-squared, this is O(n2) or quadratic complexity. 
+
+[source](https://stackoverflow.com/questions/487258/what-is-a-plain-english-explanation-of-big-o-notation/487278#487278)
