@@ -46,7 +46,7 @@ In this function every single value of **list1 **will be printed. So the number 
 
 > Subtraction is similar (except you may need to borrow instead of carry).
 
-[click here](https://stackoverflow.com/questions/487258/what-is-a-plain-english-explanation-of-big-o-notation/487278#487278)
+[source](https://stackoverflow.com/questions/487258/what-is-a-plain-english-explanation-of-big-o-notation/487278#487278)
 # O(n^2) Quadratic:
 ```python
 def func_quad(lst):
