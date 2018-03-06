@@ -18,7 +18,7 @@
 * Python internally represents each Unicode character with 16 bits (i.e., 2 bytes).
 * * So for example a six-character string, such as 'sample' would be stored in 12 consecutive bytes of memory. 
 
-![](http://zokit.co.uk/wp-content/uploads/2014/10/KASH.jpg)
+[IMG]http://i68.tinypic.com/2reh46q.png[/IMG]
 
 
 
