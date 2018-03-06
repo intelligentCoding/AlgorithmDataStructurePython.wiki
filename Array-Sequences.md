@@ -1,0 +1,20 @@
+## Low Level Arrays
+* Memory of computer stored in bits.
+* Typical unit is byte, which is 8 bits.
+* Computer typically use memory address.
+* Each byte associated with unique address
+* * Byte #2144 verses Byte #2145
+* Computer hardware is designed, in theory, so that any byte of the main memory can be efficiently accessed. 
+* Computer's main memory performs as **Random Access Memory (RAM)**
+* Just as easy to retrieve byte #865231685 as it is to retrieve byte #203
+* Individual byte of memory can be stored or retrieved in O(1) time. 
+* Programming language keeps track of the association between an identifier and the memory address. 
+* May want a video game to keep track of the top ten scores for that game.
+* Prefer to use a single name for the group.
+* Use index numbers to refer to high scores in that group. 
+* A group of related variables can be stored one after another in a contiguous portion of the computer's memory. 
+* We will denote such a representation as an **array.**
+* A text string is stored as an ordered sequence of individual characters. 
+* Python internally represents each Unicode character with 16 bits (i.e., 2 bytes).
+* * So for example a six-character string, such as 'sample' would be stored in 12 consecutive bytes of memory. 
+
