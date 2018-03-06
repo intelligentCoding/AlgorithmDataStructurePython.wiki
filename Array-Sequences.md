@@ -17,5 +17,8 @@
 * A text string is stored as an ordered sequence of individual characters. 
 * Python internally represents each Unicode character with 16 bits (i.e., 2 bytes).
 * * So for example a six-character string, such as 'sample' would be stored in 12 consecutive bytes of memory. 
-![Array Sequences](https://drive.google.com/file/d/16PW-USixzSG889FmGDbztKt0LS6Kbsjv/view?usp=sharing)
+
+![](https://drive.google.com/file/d/16PW-USixzSG889FmGDbztKt0LS6Kbsjv/view?usp=sharing)
+
+
 
