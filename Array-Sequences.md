@@ -21,5 +21,6 @@
 ![](http://i68.tinypic.com/2reh46q.png)
 ### Example
 Here is an array of six **characters**. Each location within an array as a cell and an integer **Index** describes it's location.
+
 ![](http://i63.tinypic.com/35avjuc.png)
 
