@@ -23,4 +23,11 @@
 Here is an array of six **characters**. Each location within an array as a cell and an integer **Index** describes it's location.
 
 ![](http://i63.tinypic.com/35avjuc.png)
-
+### Something to be remembered
+Each cell of an array uses the same number of bytes and it can be accessed in constant time. To compute the appropriate address you use the following formula:
+**start + (cellsize)(index)**
+## Referential Arrays
+* A single list instance may include multiple references to the same object as elements of the list.
+* Single object can be an element of two or more lists.
+* When computing the slice of a list, the result is a new list instance. 
+* New list has references to the same elements that are in a original list. 
