@@ -31,3 +31,8 @@ Each cell of an array uses the same number of bytes and it can be accessed in co
 * Single object can be an element of two or more lists.
 * When computing the slice of a list, the result is a new list instance. 
 * New list has references to the same elements that are in a original list. 
+### Example:
+Imagine 100 students names with ID Numbers and each cell of the array needs to have the same number of bytes. **How can we avoid having to have a series of names?** 
+
+**Solution:** We can use an array of object References. 
+![](http://i67.tinypic.com/33dihrb.png)
