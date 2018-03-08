@@ -36,3 +36,27 @@ Imagine 100 students names with ID Numbers and each cell of the array needs to h
 
 **Solution:** We can use an array of object References. 
 ![](http://i67.tinypic.com/33dihrb.png)
+
+##Dynamic Arrays
+For dynamic arrays we do not need to specify the size of it beforehand. You can keep constantly adding to it. Run this python code and keep increasing the size of **'n'** in for loop. 
+```python
+import sys
+
+# set the value of N
+n = 10
+
+data = []
+
+for i in range(50):
+    # Here we are gonna find out the number of elements in the list
+    a = len(data)
+    #This ill tell us the size in bytes
+    b = sys.getsizeof(data)
+
+    print ('Length :' + str(a) +  'Size in bytes :' + str(b))
+
+    #Now we will increase length by one
+    data.append(n)
+```
+**Here are the results**
+![](http://i65.tinypic.com/2irvf9d.png)
