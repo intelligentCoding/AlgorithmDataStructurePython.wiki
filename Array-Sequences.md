@@ -74,3 +74,5 @@ What python does it allocates more memory to items in array then needed to accom
 * 4. Insert the new element in the new array.
 * So basically we are creating a new array **B**, storing elements of **A** in **B** and then reassigning reference **A** to the new array. 
 ![](http://i63.tinypic.com/ibxj04.png)
+
+What is not shown in this picture is the garbage collection of the old array and insertion of new elements. 
