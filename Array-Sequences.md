@@ -60,3 +60,5 @@ for i in range(50):
 ```
 **Here are the results**
 ![](http://i65.tinypic.com/2irvf9d.png)
+What python does it allocates more memory to items in array then needed to accommodate coming elements. 
+
