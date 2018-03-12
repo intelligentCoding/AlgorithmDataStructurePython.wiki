@@ -60,5 +60,17 @@ for i in range(50):
 ```
 **Here are the results**
 ![](http://i65.tinypic.com/2irvf9d.png)
+
+
 What python does it allocates more memory to items in array then needed to accommodate coming elements. 
 
+## Implementation of Dynamic Array
+* The key is to provide means to grow the array **A** that stores the elements of a list.
+* We can't actually grow the array, it's capacity is fixed. 
+* If an element is appended o a list at a time when the underlying array is full, we will need to perform the following steps: 
+1. Allocate a new array **B** with larger capacity.
+2. Set B[i] = A[i], for i=0, ..., n-1, where n denotes current numbers of items. 
+3. Set A = B, that is, we henceforth use B as the array supporting the list. 
+4. Insert the new element in the new array.
+* So basically we are creating a new array **B**, storing elements of **A** in **B** and then reassigning reference **A** to the new array. 
+![](http://i63.tinypic.com/ibxj04.png)
