@@ -138,3 +138,6 @@ class DynamicArray(object):
 ## Amortized Analysis
 The strategy of replacing an array with a new, larger array might at first seem slow. The single append operation may require O(n) time to perform. Our new array allow us to add **n** new elements before the array must be replaced. Using an algorithmic design patter called **Amortization**, we can show that performing a sequence of such append operations on a dynamic array is actually quite efficient. 
 ![](http://i65.tinypic.com/mohp2.png)
+* 1. Allocate memory for a larger array size, typical twice the old array.
+* 2. Copy the contents of old array to new array.
+* 3. Free the old array. 
