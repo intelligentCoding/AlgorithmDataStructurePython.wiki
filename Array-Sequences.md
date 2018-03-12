@@ -141,3 +141,4 @@ The strategy of replacing an array with a new, larger array might at first seem 
 * 1. Allocate memory for a larger array size, typical twice the old array.
 * 2. Copy the contents of old array to new array.
 * 3. Free the old array. 
+![](http://i65.tinypic.com/2rcny8g.png)
