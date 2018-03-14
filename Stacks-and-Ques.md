@@ -8,3 +8,8 @@
 * It provides an ordering based on length of time in the collection. 
 * Newer items are near the top, while older items are near the base. 
 ![](http://i63.tinypic.com/2vt2onr.png)
+
+* Note how the first items "pushed" to the stack begin at the base, and as items are "popped" out. 
+* Stacks are fundamentally important, as they can be used to reverse the order of items. 
+* The order of insertion is the reverse of the order of removal. 
+![](http://i65.tinypic.com/9px2qs.png)
