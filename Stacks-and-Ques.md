@@ -7,3 +7,4 @@
 * This ordering principle is sometimes called **LIFO**, **Last-in First-out**
 * It provides an ordering based on length of time in the collection. 
 * Newer items are near the top, while older items are near the base. 
+![](http://i63.tinypic.com/2vt2onr.png)
