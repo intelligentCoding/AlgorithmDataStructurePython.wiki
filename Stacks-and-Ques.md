@@ -13,3 +13,6 @@
 * Stacks are fundamentally important, as they can be used to reverse the order of items. 
 * The order of insertion is the reverse of the order of removal. 
 ![](http://i65.tinypic.com/9px2qs.png)
+
+* Considering this reversal property, you can perhaps think of example of stack that occur as you use your computer. 
+* For example, every web browser has a Back button. 
