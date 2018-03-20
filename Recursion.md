@@ -11,7 +11,7 @@ Let's try to understand recursion through an example exercise of creating the fa
 * if n = 0, then n! = 1
 * 4! = 4*3*2*1 = 24
 How can we state this in a recursive manner? This is where the concept of **Base Case** comes in. 
-4! = 4*(3*2*1) = 24
+4! = 4*( 3 * 2 * 1) = 24
 We can also say that 
 4! = 4* 3! = 24 or n! = n*(n-1)!
 * **NOTE** if n = 0, then n! = 1.
