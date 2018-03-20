@@ -90,8 +90,15 @@ b.nextNode = c
 * These "Dummy" nodes are knows as **Sentinels** (or guards).
 ![](http://i63.tinypic.com/24lmx75.jpg)
  
-## Insertion into Doubly linked List
+### Insertion into Doubly linked List
 * Every insertion into our doubly linked list representation will take place between a pair of existing nodes.
 * When a new element is inserted at the front of the sequence, we will simply add the new node between the header and the node that is currently after header. 
 ![](http://i65.tinypic.com/2e5mveu.jpg)
 
+### Insertion of a Node to front
+* 1. Before the operation
+![](http://i66.tinypic.com/2is9zl2.jpg)
+* 2. After Creating the new node
+![](http://i67.tinypic.com/6pckyc.jpg)
+* 3. After linking the neighbors to the new node. 
+![](http://i66.tinypic.com/15oszso.jpg)
