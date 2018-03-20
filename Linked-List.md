@@ -96,9 +96,9 @@ b.nextNode = c
 ![](http://i65.tinypic.com/2e5mveu.jpg)
 
 ### Insertion of a Node to front
-* 1. Before the operation
+* 1. **Before the operation**
 ![](http://i66.tinypic.com/2is9zl2.jpg)
-* 2. After Creating the new node
+* 2. **After Creating the new node**
 ![](http://i67.tinypic.com/6pckyc.jpg)
-* 3. After linking the neighbors to the new node. 
+* 3. **After linking the neighbors to the new node.** 
 ![](http://i66.tinypic.com/15oszso.jpg)
