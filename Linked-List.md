@@ -102,3 +102,9 @@ b.nextNode = c
 ![](http://i67.tinypic.com/6pckyc.jpg)
 * 3. **After linking the neighbors to the new node.** 
 ![](http://i66.tinypic.com/15oszso.jpg)
+
+### Deletion of Node
+* The two neighbors of the node to be deleted are linked directly to each other.
+* As a result, that node will no longer be considered part of the list and it can be reclaimed by the system.
+* Because of sentinels, the same implementation can be used when deleting the first or the last element of sequence. 
+![](http://i64.tinypic.com/2dt7k7a.jpg)
