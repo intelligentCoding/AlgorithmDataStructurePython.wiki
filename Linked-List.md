@@ -46,3 +46,12 @@
 * 3. **After reassignment of the tail reference.**
 ![](http://i65.tinypic.com/fuvnnr.png)
 * **Note** that we must set the next link of the tail in (2) before we assign the tail variable to point to the new node in (3). 
+
+### Removing  an Element from Singly Linked list
+* Removing an element from the **head** of a singly linked list is essentially the reverse operation of inserting a new element at the head.
+* 1. Before the removal
+![](http://i68.tinypic.com/25i0mc7.jpg)
+* 2. After linking out the old head
+![](http://i65.tinypic.com/2qnr28z.jpg)
+* 3. Final Configuration. 
+![](http://i66.tinypic.com/5e8i7n.jpg)
