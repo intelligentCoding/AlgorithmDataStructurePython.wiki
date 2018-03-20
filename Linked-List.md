@@ -43,6 +43,6 @@
 ![](http://i63.tinypic.com/2pso935.png)
 * 2. **After creation of a new node.**
 ![](http://i67.tinypic.com/juj18h.png)
-* 3. **After reassignment of the tail reference. **
+* 3. **After reassignment of the tail reference.**
 ![](http://i65.tinypic.com/fuvnnr.png)
 * **Note** that we must set the next link of the tail in (2) before we assign the tail variable to point to the new node in (3). 
