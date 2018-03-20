@@ -89,4 +89,9 @@ b.nextNode = c
 * A **Trailer** node at the end of the list.
 * These "Dummy" nodes are knows as **Sentinels** (or guards).
 ![](http://i63.tinypic.com/24lmx75.jpg)
+ 
+## Insertion into Doubly linked List
+* Every insertion into our doubly linked list representation will take place between a pair of existing nodes.
+* When a new element is inserted at the front of the sequence, we will simply add the new node between the header and the node that is currently after header. 
+![](http://i65.tinypic.com/2e5mveu.jpg)
 
