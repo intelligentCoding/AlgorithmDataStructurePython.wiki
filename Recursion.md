@@ -30,4 +30,6 @@ def fact(n):
 print(fact(5))
 ```
 * **Let's see what is happening here**
+
+
 ![](http://i66.tinypic.com/4szfyu.jpg)
