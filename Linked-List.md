@@ -17,3 +17,17 @@
 * Note the change of the diagram for simplicity. 
 
 ![](http://i67.tinypic.com/10p6l49.png)
+
+* An **important property** of a linked list is that it does not have a predetermined fixed size. 
+* It uses space proportionally to it's current member of elements. 
+* To insert a new element at the head of the list:
+* * We create a new node
+* * Set it's element to the new element.
+* * Set it's next link to refer to the current head.
+* * Then set the list's head to point to new node. 
+* 1. Before the Insertion
+![](http://i67.tinypic.com/bhm9du.png)
+* 2. After creation of a new node.
+![](http://i66.tinypic.com/i2m6nl.png)
+* 3. After reassignment of the head reference. 
+![](http://i63.tinypic.com/5cej9i.png)
