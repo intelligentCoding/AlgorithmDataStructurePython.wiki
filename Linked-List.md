@@ -78,3 +78,15 @@ a.nextNode = b
 b.nextNode = c
 ```
 
+## Doubly Linked List
+ * In a double linked list, we define a linked list in which each node keeps and explicit reference to the node before it **and** a reference to the node after it.
+* These lists allow a greater variety of O(1)-time update operations, including insertions and deletions.
+* We continue to use the term "**Next**" for the reference to the node that follows another.
+* We have a new term "**prev**" for the reference to the node that precedes it. 
+### Sentinel Node
+* We add special nodes at both ends of the list.
+* A **header** node at the beginning of the list.
+* A **Trailer** node at the end of the list.
+* These "Dummy" nodes are knows as **Sentinels** (or guards).
+![](http://i63.tinypic.com/24lmx75.jpg)
+
