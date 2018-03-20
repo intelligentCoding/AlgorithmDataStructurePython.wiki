@@ -55,3 +55,9 @@
 ![](http://i65.tinypic.com/2qnr28z.jpg)
 * 3. **Final Configuration.** 
 ![](http://i66.tinypic.com/5e8i7n.jpg)
+
+### Removal of element at tail
+* We cannot easily delete the last node of a singly linked list.
+* Even if we maintain a tail reference directly to the last node of the list, we must be able to access the node before the last node in order to remove the last node.
+* But we cannot reach the node before the tail by following next links from the tail.
+* If we want to support such an operation efficiently, we will need to make our list **Doubly Linked**. 
