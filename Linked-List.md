@@ -7,3 +7,4 @@
 
 * The list instance maintains a member name **Head** that identifies the first node of the list.
 * In some applications another member named **Tail** that identifies the last node of the list. 
+![](http://i67.tinypic.com/bezgrd.png)
