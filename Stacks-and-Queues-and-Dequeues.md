@@ -138,7 +138,7 @@ print(q.dequeue())
 * * **Important**: It is important to note that even though the deque can assume many of the characteristics of stacks and queues, it does not require the LIFO and FIFO ordering that are enforced by those data structures. It is up to you to make consistent use of the addition and removal operations. 
 ![](http://i65.tinypic.com/8xsbb5.png)
 
-##Implementations of Dequeue
+## Implementations of Dequeue
 ```python
 class Deque(object):
 
