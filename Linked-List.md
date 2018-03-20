@@ -61,3 +61,19 @@
 * Even if we maintain a tail reference directly to the last node of the list, we must be able to access the node before the last node in order to remove the last node.
 * But we cannot reach the node before the tail by following next links from the tail.
 * If we want to support such an operation efficiently, we will need to make our list **Doubly Linked**. 
+### Implementation of Singly Linked List
+```python
+class Node(object):
+
+    def __init__(self, value):
+
+        self.value = value
+        self.nextNode = None
+
+a = Node(1)
+b = Node(2)
+c = Node(3)
+
+a.nextNode = b
+b.nextNode = c
+```
