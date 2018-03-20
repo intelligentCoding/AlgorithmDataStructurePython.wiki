@@ -125,7 +125,9 @@ q.enqueue(2)
 print(q.dequeue())
 # it will be one. 
 ```
-##Deque
+
+
+## Deque
 * A Deque, also knows as a double-ended queue, is an ordered collection of items similar to the queue.
 * It has two ends, a front and a rear, and the items remain positioned in the collection.
 * What makes a deque different is the unrestrictive nature of adding and removing items. 
