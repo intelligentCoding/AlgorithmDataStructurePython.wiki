@@ -6,4 +6,4 @@
 *  A second property of trees is that all of the children of one **Node** are independent of the children of another node.
 * A third property is that each leaf *Node** is unique. 
 * Another example of Trees is file system.
-* * ![](http://i65.tinypic.com/ofvb04.jpg)
+* * ![](http://i64.tinypic.com/angg37.jpg)
