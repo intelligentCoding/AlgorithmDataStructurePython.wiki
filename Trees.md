@@ -118,4 +118,7 @@ print(r)
 [6, [4, [], []], []]
 [9, [6, [4, [], []], []], [8, [], [7, [], []]]]
 ```
-
+## Nodes and References Implementation 
+* In this case we will define a class that has attributes for the root value, as well as the left and right subTrees. 
+* Since this representation more closely follows that object-oriented programming paradigm, we will continue to use this representation. 
+![](http://i67.tinypic.com/wqopxz.jpg)
