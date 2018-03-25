@@ -34,3 +34,18 @@
 * A sub tree is a set of nodes and edges comprised of a parent and all the descendants of that parent. 
 ### Leaf Node
 * A leaf node is a node that has no children. 
+### Level
+* The level of a node **"n"** is the number of edges on the path from the root node to n. 
+### Height
+* The height of a tree is a equal to the maximum level of any node in the tree. 
+## Full definition of a Tree
+We have described all the parts of a tree, now let's bring them together for a full formal definition!
+* A tree consists of a set of nodes and a set of edges that connect pairs of nodes. A tree has the following properties:
+* * Once node of the tree is designated as the root node.
+* * Every node **n**, except the root node, is connected by an edge from exactly one other node **p**, where **p** is the parent of **n**.
+* * A unique path traverses from the root to each node.
+* * If each node in the tree has maximum of two children, we say that tree is a **binary tree**. 
+## Recursive Definition of a Tree
+* A tree is either empty or consists of a root and zero or more sub trees, each of which is also a tree.
+* The root of each sub tree is connected to the root of the parent tree by an edge. 
+![](http://i63.tinypic.com/2colls8.jpg)
