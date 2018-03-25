@@ -22,3 +22,15 @@
 
 ![](http://i67.tinypic.com/102o6kz.jpg)
 
+### Path
+* A path is an ordered list of nodes that are connected by edges.
+* For example:
+* * Mammal ----> Carnivora ----> Felidae ----> Fellis is a path.
+### Children 
+* The set of nodes **"c"** that have incoming edges from the same node to are said to be the children of that node. 
+### Siblings
+* Nodes in the tree that are children of the same parent are said to be siblings. 
+### Sub Tree 
+* A sub tree is a set of nodes and edges comprised of a parent and all the descendants of that parent. 
+### Leaf Node
+* A leaf node is a node that has no children. 
