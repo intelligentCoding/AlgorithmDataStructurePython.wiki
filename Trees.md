@@ -49,3 +49,12 @@ We have described all the parts of a tree, now let's bring them together for a f
 * A tree is either empty or consists of a root and zero or more sub trees, each of which is also a tree.
 * The root of each sub tree is connected to the root of the parent tree by an edge. 
 ![](http://i63.tinypic.com/2colls8.jpg)
+
+## Tree Representation Implementation
+Let's look at the implementation of Tree as a list of lists. This is the simplest way we can implement a tree in Python. **This is not the standard way of implement a tree**.
+* In a list of lists tree, we will store the value of the root node as the first element of the list.
+* The second element of the list will itself be a list that represents the left sub tree.
+* The third element of the list will be another list that represents the right sub tree. 
+![](http://i66.tinypic.com/24gufde.jpg)
+
+
