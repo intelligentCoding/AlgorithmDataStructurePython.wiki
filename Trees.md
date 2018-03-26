@@ -180,7 +180,13 @@ In a postorder traversal, we recursively do a postorder traversal of the left su
 * Suppose that you wanted to read this book from front to back. 
 * The preorder traversal gives you exactly that ordering. 
 * Starting at the root of the tree (the Book node) we will follow the preorder traversal instructions. 
-* We recursively call preorder on the left child, in this case Chapter1. 
-* We again recursively call preorder on the left child to get to Section 1.1.
-* Since Section 1.1 has no children, we do not make any additional recursive calls.
+* We recursively call preorder on the left child, in this case **Chapter1**. 
+* We again recursively call preorder on the left child to get to **Section 1.1**.
+* **Since Section 1.1** has no children, we do not make any additional recursive calls.
+* When we are finished with Section 1.1, we move up the tree to Chapter 1. 
+* At this point we still need to visit the right subtree of Chapter 1, which is Section 1.2.
+* As before we visit the left subtree, which brings us to Section 1.2.1, then we visit the node for Section 1.2.2. 
+* With Section 1.2 finished, we return to Chapter 1. 
+* Then we return to the Book node and follow the same procedure for Chapter 2.
+
 
