@@ -188,5 +188,17 @@ In a postorder traversal, we recursively do a postorder traversal of the left su
 * As before we visit the left subtree, which brings us to Section 1.2.1, then we visit the node for Section 1.2.2. 
 * With Section 1.2 finished, we return to Chapter 1. 
 * Then we return to the Book node and follow the same procedure for Chapter 2.
+**Base Check**
+* Base case is simply to check if the tree exists. 
+* If the tree parameter is None, then the function returns without taking any action.
+```python
+def preorder(tree):
+    if tree:
+        print(tree.getRootVal())
+        preorder(tree.getLeftChild())
+        preorder(tree.getRightChild)
+```
+
+
 
 
