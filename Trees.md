@@ -213,7 +213,7 @@ def preorder(self):
 * The reason is that you very rarely want to just traverse the tree.
 * In most cases you are going to want to accomplish something else while using one of the basic traversal patterns. 
 * We will write the rest of the traversals as external functions.
-### PostorderTraversal Implementation:
+## Postorder Traversal Implementation:
 The algorithm for the postorder traversal is nearly identical to preorder except that we move the call to print to the end of the function.
 ```python
 def preorder(self):
@@ -222,4 +222,14 @@ def preorder(self):
         postorder(tree.getLeftChild())
         print(tree.getRootVal())
 ```
+## Inorder Traversal Implementation:
+* In the inorder traversal we visit the left subtree, followed by the root, and finally the right subtree.
+* Notice that in all three of the traversal functions we are simply changing the position of the print statement with respect to the two recursive function calls.
 
+```python
+def preorder(self):
+    if tree != None:
+        postorder(tree.getLeftChild())
+        print(tree.getRootVal())
+        postorder(tree.getLeftChild())
+```
