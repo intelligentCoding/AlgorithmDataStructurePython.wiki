@@ -177,4 +177,10 @@ In an inorder traversal, we recursively do an inorder traversal on the left subt
 In a postorder traversal, we recursively do a postorder traversal of the left subtree and the right subtree followed by a visit to the root node. 
 ### Preorder Traversal Implementation:
 ![](http://i64.tinypic.com/296cev8.jpg)
+* Suppose that you wanted to read this book from front to back. 
+* The preorder traversal gives you exactly that ordering. 
+* Starting at the root of the tree (the Book node) we will follow the preorder traversal instructions. 
+* We recursively call preorder on the left child, in this case Chapter1. 
+* We again recursively call preorder on the left child to get to Section 1.1.
+* Since Section 1.1 has no children, we do not make any additional recursive calls.
 
