@@ -198,7 +198,16 @@ def preorder(tree):
         preorder(tree.getLeftChild())
         preorder(tree.getRightChild)
 ```
-
+**We can also implement preorder as a method of the BinaryTree class**
+The internal method must check for the existence of the left and the right children before making the recursive call to preorder.
+```python
+def preorder(self):
+    print(self.key)
+    if self.leftChild:
+        self.leftChild.preorder()
+    if self.rightChild:
+        self.rightChild.preorder()
+```
 
 
 
