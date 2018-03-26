@@ -165,3 +165,16 @@ r.insertLeft('b')
 print(r.getLeftChild().getRootVal())
 print(r.getRootVal())
 ```
+## Tree Traversal
+* There are three commonly used patterns to visit all the nodes in a tree.
+* The difference between these patterns is the order in which each node is visited (a "**Traversal**").
+* The three traversals we will look at are called:
+* 1. **Preorder**
+   In a preorder traversal, we visit the root node first, then recursively do a preorder traversal of the left subtree, followed by a recursive preorder traversal of the right sub tree. 
+* 2. **Inorder**
+In an inorder traversal, we recursively do an inorder traversal on the left subtree, visit the root node, and finally do a recursive inorder traversal of the right subtree. 
+* 3. **Postorder**
+In a postorder traversal, we recursively do a postorder traversal of the left subtree and the right subtree followed by a visit to the root node. 
+### Preorder Traversal Implementation:
+![](http://i64.tinypic.com/296cev8.jpg)
+
